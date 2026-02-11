@@ -4906,4 +4906,10 @@ But I'm not gonna lie down until I get there.
 
 > - Haz bien y no mires a quién.
 
+*Germán Parlatto*
+
+---------
+
+> - Nunca olvides incluir la cláusula `WHERE` en un `DELETE FROM`.
+
 *Anónimo*
